@@ -49,11 +49,11 @@ onMounted(load)
     </section>
     <div class="section-head"><h2>Jadwal pembayaran</h2><RouterLink to="/catatan">Semua catatan</RouterLink></div>
     <div class="dashboard-queue">
-      <section class="queue-section">
+      <section class="queue-section queue-overdue">
         <div class="section-head"><h3>Terlambat</h3><span class="count">{{ late.length }} catatan</span></div>
         <DebtList :rows="late" empty="Tidak ada pembayaran yang lewat jatuh tempo." />
       </section>
-      <section class="queue-section">
+      <section class="queue-section queue-upcoming">
         <div class="section-head"><h3>7 hari ke depan</h3><span class="count">{{ soon.length }} catatan</span></div>
         <DebtList :rows="soon" empty="Tidak ada pembayaran yang jatuh tempo dalam 7 hari ke depan." />
       </section>

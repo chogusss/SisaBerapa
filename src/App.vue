@@ -45,8 +45,8 @@ async function keluar() {
     <a class="skip-link" href="#main-content" @click.prevent="focusMain">Lewati ke konten</a>
     <header class="app-header">
       <div class="app-header-inner">
-        <RouterLink v-if="!isLogin" class="wordmark" to="/">Sisa<span>Berapa</span></RouterLink>
-        <div v-else class="wordmark">Sisa<span>Berapa</span></div>
+        <RouterLink v-if="!isLogin" class="wordmark" to="/" aria-label="SisaBerapa"><span class="brand-mark" aria-hidden="true">S</span><span>Sisa<span class="brand-accent">Berapa</span></span></RouterLink>
+        <div v-else class="wordmark"><span class="brand-mark" aria-hidden="true">S</span><span>Sisa<span class="brand-accent">Berapa</span></span></div>
         <nav v-if="!isLogin" class="primary-nav" aria-label="Navigasi utama">
           <RouterLink v-for="link in links" :key="link.to" :to="link.to" :class="{ 'nav-current': isActive(link.to) }" :aria-current="isActive(link.to) ? 'page' : undefined">{{ link.label }}</RouterLink>
         </nav>
